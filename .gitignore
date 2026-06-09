@@ -1,0 +1,21 @@
+# This repo is a publish target for electron-builder, not a source folder.
+# Build artifacts are uploaded to GitHub *Releases* automatically — never
+# committed into the repo tree. Ignore any that land here locally so a stray
+# binary is never pushed by hand.
+
+# Installers & update artifacts
+*.exe
+*.exe.blockmap
+*.blockmap
+latest.yml
+latest-mac.yml
+latest-linux.yml
+
+# Build output folders
+release/
+dist/
+out/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
